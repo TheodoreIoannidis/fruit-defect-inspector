@@ -5,11 +5,8 @@ A simulated fruit defect inspection pipeline that represents a realistic product
 
 - *Defect classes*: For the first version I focused on the following defect classes:
     - **healthy**  
-    - **bruise** 
-    - **rot**
-    - **discoloration** 
-    - **surface damage** 
-    - **mold**
+    - **citrus_canker**
+    - **melanose**
 
 ## Objective
     The simulated factory wants to:
